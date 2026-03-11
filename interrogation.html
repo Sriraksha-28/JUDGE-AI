@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Interrogation Mode</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<video autoplay muted loop id="bgVideo">
+<source src="assets/background.mp4" type="video/mp4">
+</video>
+
+<div class="container">
+
+<h1>INTERROGATION MODE</h1>
+
+<p>Why are you on this website?</p>
+
+<button onclick="answer('procrastinating')">I'm procrastinating</button>
+<button onclick="answer('curious')">Just curious</button>
+<button onclick="answer('mistake')">Clicked by mistake</button>
+<button onclick="answer('lost')">I have no idea</button>
+
+<p id="aiResponse"></p>
+
+</div>
+
+<script src="js/interrogation.js"></script>
+
+</body>
+</html>
